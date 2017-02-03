@@ -26,9 +26,9 @@ Incluye clases para definir los objetos y personajes del juego.
 
 [**gamestate.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/gamestate.py)  
 Lo necesario para representar una pantalla en juego.   
-*[gamestate.GameState()](https://github.com/BigfooTsp/Pygame.Cris/wiki/gamestate.GameState())  
+* [gamestate.GameState()](https://github.com/BigfooTsp/Pygame.Cris/wiki/gamestate.GameState())  
 
-[**statebase.py](https://github.com/BigfooTsp/Pygame.Cris/wiki/statebase.py)  
+[**statebase.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/statebase.py)  
 [**menustatebase.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/menustatebase.py)  
 
 [**grupo_state.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/grupo_state.py)   
