@@ -1,27 +1,27 @@
 ## Módulos y objetos:
 
-**juego.py**
-* juego.Juego()  
+[**juego.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/juego.py)
+* [juego.Juego()](https://github.com/BigfooTsp/Pygame.Cris/wiki/juego.Juego()) 
  
-**singleton.py**  
-* singleton.Singleton()
+[**singleton.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/singleton.py)
+* [singleton.Singleton()](https://github.com/BigfooTsp/Pygame.Cris/wiki/singleton.Singleton())
 
 [**gamemanager.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/gamestate.py)  
-* gamemanager.GameManager()
+* [gamemanager.GameManager()](https://github.com/BigfooTsp/Pygame.Cris/wiki/gamemanager.GameManager())
 
-**elementos.py**  
-* elementos.Elemento()
-* elementos.Conducta()
+[**elementos.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/elementos.py)
+* [elementos.Elemento()](https://github.com/BigfooTsp/Pygame.Cris/wiki/elementos.Elemento())
+* [elementos.Conducta()](https://github.com/BigfooTsp/Pygame.Cris/wiki/elementos.Conducta())
 
-**grupo_state.py**  
-* grupo_state.GrupoState()
+[**grupo_state.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/grupo_state.py) 
+* [grupo_state.GrupoState()](https://github.com/BigfooTsp/Pygame.Cris/wiki/grupo_state.GrupoState())
 
-**escenario.py**  
-* escenario.Mapa()
-* escenario.Tile()
+[**escenario.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/escenario.py)
+* [escenario.Mapa()](https://github.com/BigfooTsp/Pygame.Cris/wiki/escenario.Mapa())
+* [escenario.Tile()](https://github.com/BigfooTsp/Pygame.Cris/wiki/escenario.Tile())
 
-**scrolling.py**
-* scrolling.Camara()
+[**scrolling.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/scrolling.py)
+* [scrolling.Camara()](https://github.com/BigfooTsp/Pygame.Cris/wiki/scrolling.Camara())
 
-**utils.py**  
+[**utils.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/utils.py)
    
