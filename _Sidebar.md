@@ -8,7 +8,7 @@
 * [singleton.Singleton()](https://github.com/BigfooTsp/Pygame.Cris/wiki/singleton.Singleton())
 
 [**gamemanager.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/gamemanager.py)  
-* [gamemanager.GameManager()](https://github.com/BigfooTsp/Pygame.Cris/wiki/gamemanager.GameManager())
+* [gamemanager.GameManager()](https://github.com/BigfooTsp/Pygame.Cris/wiki/gamemanager.py#gamemanagergamemanager)
 
 [**elementos.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/elementos.py)
 * [elementos.Elemento()](https://github.com/BigfooTsp/Pygame.Cris/wiki/elementos.Elemento())
