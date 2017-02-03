@@ -10,8 +10,8 @@
 * gamemanager.GameManager()
 
 **elementos.py**  
-*elementos.Elemento()
-*elementos.Conducta()
+* elementos.Elemento()
+* elementos.Conducta()
 
 **grupo_state.py**  
 * grupo_state.GrupoState()
