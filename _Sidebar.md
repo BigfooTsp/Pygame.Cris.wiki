@@ -15,7 +15,7 @@
 * [elementos.Conducta()](https://github.com/BigfooTsp/Pygame.Cris/wiki/elementos.Conducta())
 
 [**gamestate.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/gamestate.py)  
-*[gamestate.GameState()](https://github.com/BigfooTsp/Pygame.Cris/wiki/gamestate.GameState())  
+* [gamestate.GameState()](https://github.com/BigfooTsp/Pygame.Cris/wiki/gamestate.GameState())  
 
 [**statebase.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/statebase.py)  
 [**menustatebase.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/menustatebase.py)  
