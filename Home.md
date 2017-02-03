@@ -17,7 +17,7 @@ Aporta a Gamemanager el 'patrón singleton' que impide más de una instancia de 
 
 [**gamemanager.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/gamestate.py)   
 Gestiona el loop y los intercambios entre las diferentes pantallas del juego. 
-* [gamemanager.GameManager()](https://github.com/BigfooTsp/Pygame.Cris/wiki/gamemanager.GameManager())
+* [gamemanager.GameManager()](https://github.com/BigfooTsp/Pygame.Cris/wiki/gamemanager.py#gamemanagergamemanager)
 
 [**elementos.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/elementos.py)  
 Incluye clases para definir los objetos y personajes del juego.
