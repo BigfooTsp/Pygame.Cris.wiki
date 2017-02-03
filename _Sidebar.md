@@ -1,4 +1,5 @@
 ## Módulos y objetos:
+[**home**](https://github.com/BigfooTsp/Pygame.Cris/wiki)
 
 [**juego.py**](https://github.com/BigfooTsp/Pygame.Cris/wiki/juego.py)
 * [juego.Juego()](https://github.com/BigfooTsp/Pygame.Cris/wiki/juego.Juego()) 
