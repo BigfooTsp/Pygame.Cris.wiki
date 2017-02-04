@@ -2,7 +2,8 @@
 Engine para juegos tipo RPG que desarrollo como práctica de python y pygame.  
 Utilizo Python 3.4 y Pygame 1.9.2.
 
-[Aquí imagen del organigrama]  
+## Relación entre los módulos:
+![Organigrama](https://github.com/BigfooTsp/Pygame.Cris/blob/master-GameDirector/utilidades/imagenes/Wiki/m%C3%B3dulos.gif?raw=true) 
 
 ##Módulos y objetos:  
 
