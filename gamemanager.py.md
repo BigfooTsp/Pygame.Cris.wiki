@@ -9,33 +9,47 @@ info:
 De esta forma solo se permite una sola instancia del objeto GameManager por muchos States  
 que se creen.  
 
-## gamemanager.GameManager()
-### Inicia módulo pygame:   
-Inicial el módulo pygame, el reloj y configura la pantalla de juego.  
-También crea el personaje principal (_self.player_)  
-Contiene una lista (_self.states_) donde se instancia las pantallas (states) del juego. Sobre  
-esta lista actúan los métodos que gestionan el estado del juego.
+## Objetos:
+### gamemanager.GameManager()  
+**Bucle de Juego:**  
+El bucle en el juego sigue la estructura _load content_ > _update_ > _draw_ mediante unos métodos que  
+inician estos diferentes pasos en el state que esté activo.
+**Métodos del bucle**
+* **handleEvents(self, events)**  
+Detecta las entradas de teclado y ratón.  
 
-### Dirige el loop del juego.  
-* **handleEvents**:   
-Recoge las entradas del teclado y ratón, las cuales envía al state para que este los procese.
-* **update**:  
-Actualiza el juego
-* **draw**:  
-Ordena dibujar la pantalla.
+* **update(self)**  
+Gestiona el reloj e inicia el update del state para actualizar eventos.
 
-### Gestiona los cambios entre los diferentes states.  
-* **cleanup(self)**:  
-Borra el state de _self.states_ y cierra la pantalla para iniciar otra.
+* **draw(self)**  
+Dibuja el resultado en la pantalla antes de iniciarse una nueva fase en el bucle.  
 
-* **changestate(self, gameState)**:  
-Borra de _self.states_ la pantalla actual e inicia otra sin salirse del bucle de  
-juego iniciado por juego.Juego.
+**Estados del juego**
+Para el intercambio entre las diferentes pantallas (states) se utiliza una lista (_self.states_) gestionada  
+por los siguientes métodos:   
 
-* **pushState**:  
+* **cleanUp (self)**  
+Ejecuta método _clenaup()_ del state activo y lo elimina de la lista _self.states_.
 
-* **popState**:  
+* **changeState (self, gameState)**  
+Ejecuta método _clenaup()_ del state activo, lo elimina de la lista _self.states_.,  
+añade un state nuevo (_gameState_) e inicia su metodo (start). De esta forma introduce el  
+nuevo state sin salirse del bucle while iniciado por el módulo juego.py.
 
-* **quit**:  
+* **pushState (self, gameState)**  
+Pausa del juego. Introduce un state que representa la pausa del juego y mantiene la pantalla  
+activa en espera en la lista _self.states_.
+
+* **popState(self)**  
+Retoma una pantalla que estaba en pausa.
+
+* **quit(self)**  
+Cierra el juego.
+
+**Modo test:**  
+El objeto tiene un método _**test(self)**_ Que representa en la pantalla de juego información   
+válida para desarrollarlo, como los rectángulos de colisión, los fps, las colisiones, posición   
+del ratón. Esto está controlado por la variable **self.test_mode**. Está se activa con la variable   
+**test_mode** del  módulo **juego.py**
 
 
